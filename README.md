@@ -1,10 +1,12 @@
 # MoreStackables
 
-A BepInEx mod for Mycopunk that makes upgrades stackable in the base game when they are already stackable during Ouroboros.
+A BepInEx mod for Mycopunk that makes upgrades stackable in the base game when they are already stackable during
+Ouroboros.
 
 ## What it does
 
-In vanilla Mycopunk, many upgrades can only be stacked while running Ouroboros (temporary mission upgrades). Outside of Ouroboros, equipping a second copy of the same upgrade is blocked.
+In vanilla Mycopunk, many upgrades can only be stacked while running Ouroboros (temporary mission upgrades). Outside of
+Ouroboros, equipping a second copy of the same upgrade is blocked.
 
 This mod promotes those Ouro-only stackable upgrades so they use permanent stacking rules everywhere:
 
@@ -22,8 +24,8 @@ You still need multiple owned instances and free hex grid space. The mod does no
 
 ## Dependencies
 
-* Mycopunk
-* [BepInEx](https://github.com/BepInEx/BepInEx) (BepInExPack_Mycopunk 5.4.2403 or compatible)
+- Mycopunk
+- [BepInEx](https://github.com/BepInEx/BepInEx) (BepInExPack_Mycopunk 5.4.2403 or compatible)
 
 ## Building
 
@@ -31,7 +33,7 @@ You still need multiple owned instances and free hex grid space. The mod does no
 dotnet build --configuration Release
 ```
 
-Output DLL: `bin/Release/net48/MoreStackables.dll`
+Output DLL: `bin/Release/netstandard2.1/MoreStackables.dll`
 
 ## Installing
 
@@ -43,9 +45,9 @@ Output DLL: `bin/Release/net48/MoreStackables.dll`
 
 `BepInEx/config/sparroh.morestackables.cfg`
 
-| Setting | Default | Description |
-|--------|---------|-------------|
-| `General.Enable` | `true` | Master toggle |
+| Setting                       | Default | Description                               |
+|-------------------------------|---------|-------------------------------------------|
+| `General.Enable Stackables`   | `true`  | Master toggle                             |
 | `Debug.Log Promoted Upgrades` | `false` | Log each upgrade that receives `CanStack` |
 
 ## Notes
